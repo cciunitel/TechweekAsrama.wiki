@@ -1,0 +1,1 @@
+Powered by Data Research and Web Development Central Computer Improvement Telkom University
